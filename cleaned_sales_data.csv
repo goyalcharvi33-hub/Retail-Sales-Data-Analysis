@@ -1,0 +1,501 @@
+Sale_ID,Date,Product,Category,Quantity,Unit_Price,City,Payment_Method,Revenue
+SALE0005,2025-01-02 03:58:54,Mouse,Accessories,5,700,Delhi,Debit Card,3500
+SALE0144,2025-01-02 18:29:59,Mouse,Accessories,5,700,Delhi,Debit Card,3500
+SALE0429,2025-01-03 00:40:11,Monitor,Computers,1,15000,Kolkata,Debit Card,15000
+SALE0456,2025-01-03 10:50:30,Mobile,Mobiles,4,25000,Jaipur,Cash,100000
+SALE0401,2025-01-03 23:48:37,Keyboard,Accessories,2,1200,Jaipur,Debit Card,2400
+SALE0105,2025-01-04 00:15:16,Laptop,Computers,5,55000,Delhi,Credit Card,275000
+SALE0122,2025-01-05 11:47:56,Laptop,Computers,5,55000,Kolkata,Credit Card,275000
+SALE0412,2025-01-05 21:50:26,Keyboard,Accessories,5,1200,Jaipur,UPI,6000
+SALE0374,2025-01-07 14:38:27,Headphones,Accessories,4,2000,Delhi,Debit Card,8000
+SALE0247,2025-01-08 11:48:16,Monitor,Computers,5,15000,Jaipur,Cash,75000
+SALE0334,2025-01-08 16:34:28,Headphones,Accessories,3,2000,Delhi,Debit Card,6000
+SALE0421,2025-01-09 02:09:16,Monitor,Computers,5,15000,Delhi,Credit Card,75000
+SALE0405,2025-01-09 03:57:55,Mouse,Accessories,5,700,Bangalore,UPI,3500
+SALE0363,2025-01-09 15:36:59,Mouse,Accessories,2,700,Jaipur,Debit Card,1400
+SALE0251,2025-01-10 06:15:01,Keyboard,Accessories,3,1200,Kolkata,Credit Card,3600
+SALE0327,2025-01-13 17:41:40,Monitor,Computers,2,15000,Mumbai,Cash,30000
+SALE0200,2025-01-14 23:17:48,Monitor,Computers,3,15000,Chennai,Credit Card,45000
+SALE0113,2025-01-15 13:25:49,Headphones,Accessories,5,2000,Chennai,UPI,10000
+SALE0270,2025-01-15 18:37:27,Mobile,Mobiles,2,25000,Mumbai,UPI,50000
+SALE0151,2025-01-15 20:46:22,Mouse,Accessories,4,700,Mumbai,UPI,2800
+SALE0138,2025-01-16 22:52:49,Monitor,Computers,2,15000,Chennai,Credit Card,30000
+SALE0205,2025-01-17 01:16:20,Laptop,Computers,4,55000,Delhi,Credit Card,220000
+SALE0452,2025-01-17 20:17:45,Laptop,Computers,5,55000,Chennai,Debit Card,275000
+SALE0369,2025-01-20 03:39:13,Laptop,Computers,1,55000,Kolkata,Debit Card,55000
+SALE0181,2025-01-21 21:36:48,Laptop,Computers,4,55000,Bangalore,Debit Card,220000
+SALE0355,2025-01-23 03:16:24,Mouse,Accessories,5,700,Delhi,Debit Card,3500
+SALE0047,2025-01-23 10:59:29,Mobile,Mobiles,1,25000,Bangalore,UPI,25000
+SALE0064,2025-01-23 12:47:10,Monitor,Computers,1,15000,Chennai,Credit Card,15000
+SALE0135,2025-01-23 16:40:26,Laptop,Computers,1,55000,Delhi,UPI,55000
+SALE0331,2025-01-23 16:59:37,Monitor,Computers,3,15000,Kolkata,UPI,45000
+SALE0031,2025-01-24 01:33:45,Headphones,Accessories,5,2000,Delhi,Debit Card,10000
+SALE0387,2025-01-24 03:20:54,Mobile,Mobiles,3,25000,Mumbai,Credit Card,75000
+SALE0379,2025-01-25 03:30:13,Mobile,Mobiles,4,25000,Jaipur,Debit Card,100000
+SALE0140,2025-01-25 04:36:52,Laptop,Computers,5,55000,Chennai,Debit Card,275000
+SALE0071,2025-01-26 19:13:00,Monitor,Computers,1,15000,Bangalore,Credit Card,15000
+SALE0180,2025-01-27 20:38:08,Laptop,Computers,2,55000,Delhi,Debit Card,110000
+SALE0059,2025-01-27 21:07:46,Keyboard,Accessories,2,1200,Kolkata,Cash,2400
+SALE0084,2025-01-28 08:39:59,Monitor,Computers,1,15000,Bangalore,Cash,15000
+SALE0368,2025-01-28 13:22:12,Keyboard,Accessories,1,1200,Jaipur,UPI,1200
+SALE0069,2025-01-31 03:40:14,Mobile,Mobiles,2,25000,Kolkata,Cash,50000
+SALE0137,2025-01-31 05:54:35,Mobile,Mobiles,3,25000,Jaipur,Credit Card,75000
+SALE0296,2025-01-31 09:45:44,Keyboard,Accessories,1,1200,Delhi,Credit Card,1200
+SALE0039,2025-02-01 14:47:18,Keyboard,Accessories,5,1200,Kolkata,UPI,6000
+SALE0325,2025-02-01 16:09:42,Headphones,Accessories,4,2000,Delhi,Credit Card,8000
+SALE0298,2025-02-02 16:58:16,Keyboard,Accessories,5,1200,Delhi,Cash,6000
+SALE0266,2025-02-02 19:05:52,Laptop,Computers,5,55000,Delhi,Cash,275000
+SALE0136,2025-02-02 22:11:04,Mouse,Accessories,2,700,Kolkata,UPI,1400
+SALE0150,2025-02-03 00:49:50,Monitor,Computers,4,15000,Delhi,Cash,60000
+SALE0489,2025-02-03 08:29:37,Mouse,Accessories,5,700,Jaipur,UPI,3500
+SALE0322,2025-02-03 10:01:36,Laptop,Computers,2,55000,Mumbai,Cash,110000
+SALE0312,2025-02-03 10:08:18,Mouse,Accessories,1,700,Mumbai,Credit Card,700
+SALE0045,2025-02-03 14:33:53,Mouse,Accessories,2,700,Chennai,UPI,1400
+SALE0344,2025-02-05 03:38:19,Mouse,Accessories,2,700,Delhi,UPI,1400
+SALE0213,2025-02-05 04:31:07,Mouse,Accessories,4,700,Mumbai,Credit Card,2800
+SALE0010,2025-02-05 15:51:31,Mouse,Accessories,2,700,Jaipur,Cash,1400
+SALE0249,2025-02-06 03:29:11,Headphones,Accessories,1,2000,Bangalore,Debit Card,2000
+SALE0225,2025-02-06 07:52:24,Headphones,Accessories,4,2000,Mumbai,UPI,8000
+SALE0235,2025-02-06 20:39:50,Laptop,Computers,1,55000,Chennai,Debit Card,55000
+SALE0162,2025-02-07 16:46:21,Mobile,Mobiles,5,25000,Bangalore,Debit Card,125000
+SALE0190,2025-02-11 22:08:58,Monitor,Computers,4,15000,Delhi,UPI,60000
+SALE0246,2025-02-12 05:00:04,Headphones,Accessories,3,2000,Kolkata,Debit Card,6000
+SALE0492,2025-02-12 18:42:56,Monitor,Computers,2,15000,Mumbai,Debit Card,30000
+SALE0032,2025-02-14 08:42:58,Mobile,Mobiles,4,25000,Delhi,UPI,100000
+SALE0153,2025-02-14 14:22:01,Headphones,Accessories,3,2000,Kolkata,Debit Card,6000
+SALE0317,2025-02-16 15:51:04,Laptop,Computers,5,55000,Chennai,Debit Card,275000
+SALE0333,2025-02-16 16:10:54,Mouse,Accessories,3,700,Jaipur,Credit Card,2100
+SALE0252,2025-02-17 11:03:32,Headphones,Accessories,1,2000,Chennai,Cash,2000
+SALE0035,2025-02-17 15:16:51,Monitor,Computers,1,15000,Kolkata,Credit Card,15000
+SALE0416,2025-02-17 15:52:03,Headphones,Accessories,1,2000,Jaipur,Cash,2000
+SALE0391,2025-02-18 02:35:32,Laptop,Computers,2,55000,Chennai,Credit Card,110000
+SALE0076,2025-02-18 11:34:51,Mouse,Accessories,2,700,Chennai,Cash,1400
+SALE0183,2025-02-18 20:20:59,Headphones,Accessories,5,2000,Delhi,Credit Card,10000
+SALE0233,2025-02-19 11:04:05,Headphones,Accessories,3,2000,Jaipur,Cash,6000
+SALE0411,2025-02-20 05:14:03,Headphones,Accessories,1,2000,Bangalore,Debit Card,2000
+SALE0484,2025-02-21 06:11:30,Monitor,Computers,1,15000,Mumbai,Credit Card,15000
+SALE0101,2025-02-21 10:22:58,Mouse,Accessories,4,700,Chennai,Cash,2800
+SALE0081,2025-02-22 00:45:11,Mobile,Mobiles,5,25000,Jaipur,Cash,125000
+SALE0184,2025-02-22 12:01:59,Monitor,Computers,5,15000,Bangalore,Credit Card,75000
+SALE0160,2025-02-22 23:23:53,Keyboard,Accessories,3,1200,Jaipur,Debit Card,3600
+SALE0148,2025-02-23 05:48:28,Mouse,Accessories,1,700,Jaipur,Cash,700
+SALE0187,2025-02-23 20:59:58,Mouse,Accessories,3,700,Bangalore,UPI,2100
+SALE0068,2025-02-23 22:27:41,Keyboard,Accessories,4,1200,Kolkata,Credit Card,4800
+SALE0054,2025-02-24 03:38:34,Laptop,Computers,3,55000,Delhi,Cash,165000
+SALE0445,2025-02-24 18:05:41,Keyboard,Accessories,1,1200,Mumbai,Cash,1200
+SALE0020,2025-02-25 00:57:49,Keyboard,Accessories,3,1200,Delhi,Credit Card,3600
+SALE0462,2025-02-25 01:06:16,Keyboard,Accessories,4,1200,Jaipur,UPI,4800
+SALE0086,2025-02-25 10:44:51,Keyboard,Accessories,1,1200,Mumbai,UPI,1200
+SALE0347,2025-02-25 21:13:46,Headphones,Accessories,3,2000,Bangalore,Cash,6000
+SALE0302,2025-02-26 10:41:12,Laptop,Computers,4,55000,Delhi,Cash,220000
+SALE0299,2025-02-27 03:19:52,Monitor,Computers,2,15000,Mumbai,Credit Card,30000
+SALE0245,2025-02-27 18:22:41,Keyboard,Accessories,1,1200,Kolkata,UPI,1200
+SALE0388,2025-02-28 09:20:42,Mobile,Mobiles,3,25000,Delhi,UPI,75000
+SALE0164,2025-03-01 15:40:48,Monitor,Computers,4,15000,Jaipur,UPI,60000
+SALE0141,2025-03-02 13:00:52,Mobile,Mobiles,5,25000,Delhi,Debit Card,125000
+SALE0274,2025-03-04 16:39:35,Laptop,Computers,1,55000,Bangalore,Credit Card,55000
+SALE0365,2025-03-04 22:44:44,Monitor,Computers,3,15000,Bangalore,UPI,45000
+SALE0486,2025-03-04 22:57:13,Mouse,Accessories,3,700,Mumbai,Cash,2100
+SALE0118,2025-03-06 02:22:46,Keyboard,Accessories,2,1200,Delhi,Cash,2400
+SALE0129,2025-03-06 02:54:30,Headphones,Accessories,2,2000,Chennai,Cash,4000
+SALE0393,2025-03-06 08:45:12,Monitor,Computers,3,15000,Delhi,Cash,45000
+SALE0446,2025-03-06 20:58:46,Mouse,Accessories,3,700,Kolkata,Cash,2100
+SALE0294,2025-03-08 11:08:53,Headphones,Accessories,3,2000,Mumbai,Credit Card,6000
+SALE0477,2025-03-10 00:43:29,Monitor,Computers,2,15000,Chennai,Cash,30000
+SALE0459,2025-03-11 07:03:49,Mouse,Accessories,1,700,Mumbai,UPI,700
+SALE0467,2025-03-11 11:18:16,Laptop,Computers,4,55000,Jaipur,Credit Card,220000
+SALE0107,2025-03-12 10:39:28,Headphones,Accessories,4,2000,Jaipur,Credit Card,8000
+SALE0428,2025-03-13 02:28:46,Monitor,Computers,5,15000,Chennai,UPI,75000
+SALE0034,2025-03-13 05:09:01,Keyboard,Accessories,1,1200,Mumbai,Cash,1200
+SALE0426,2025-03-14 16:03:22,Keyboard,Accessories,3,1200,Chennai,UPI,3600
+SALE0419,2025-03-14 23:02:25,Monitor,Computers,2,15000,Delhi,Cash,30000
+SALE0404,2025-03-16 09:42:20,Keyboard,Accessories,1,1200,Chennai,Cash,1200
+SALE0132,2025-03-17 03:17:58,Mouse,Accessories,5,700,Bangalore,UPI,3500
+SALE0460,2025-03-17 10:10:16,Monitor,Computers,4,15000,Delhi,UPI,60000
+SALE0353,2025-03-18 03:32:17,Keyboard,Accessories,2,1200,Kolkata,UPI,2400
+SALE0392,2025-03-18 07:21:50,Headphones,Accessories,2,2000,Delhi,UPI,4000
+SALE0239,2025-03-19 08:05:35,Mobile,Mobiles,3,25000,Jaipur,Debit Card,75000
+SALE0243,2025-03-19 10:05:42,Laptop,Computers,1,55000,Mumbai,Credit Card,55000
+SALE0469,2025-03-20 19:43:03,Monitor,Computers,3,15000,Jaipur,Cash,45000
+SALE0290,2025-03-21 07:16:43,Keyboard,Accessories,4,1200,Kolkata,Credit Card,4800
+SALE0464,2025-03-21 20:01:13,Laptop,Computers,2,55000,Bangalore,Debit Card,110000
+SALE0227,2025-03-22 06:36:14,Mobile,Mobiles,4,25000,Delhi,Credit Card,100000
+SALE0337,2025-03-22 18:22:20,Headphones,Accessories,4,2000,Mumbai,Debit Card,8000
+SALE0152,2025-03-25 06:54:02,Mouse,Accessories,4,700,Jaipur,Debit Card,2800
+SALE0066,2025-03-25 18:49:47,Keyboard,Accessories,5,1200,Mumbai,Debit Card,6000
+SALE0017,2025-03-26 02:10:06,Monitor,Computers,2,15000,Mumbai,UPI,30000
+SALE0320,2025-03-27 03:50:04,Keyboard,Accessories,2,1200,Delhi,Cash,2400
+SALE0268,2025-03-27 09:01:59,Mobile,Mobiles,5,25000,Bangalore,Cash,125000
+SALE0432,2025-03-27 19:03:40,Mouse,Accessories,5,700,Mumbai,Debit Card,3500
+SALE0209,2025-03-28 19:36:00,Monitor,Computers,4,15000,Mumbai,Debit Card,60000
+SALE0430,2025-03-29 00:50:17,Headphones,Accessories,1,2000,Kolkata,Cash,2000
+SALE0220,2025-03-29 05:32:45,Keyboard,Accessories,3,1200,Jaipur,UPI,3600
+SALE0483,2025-03-30 17:57:37,Mouse,Accessories,1,700,Kolkata,UPI,700
+SALE0060,2025-04-01 00:45:48,Keyboard,Accessories,5,1200,Bangalore,UPI,6000
+SALE0398,2025-04-02 13:08:19,Mobile,Mobiles,2,25000,Jaipur,Cash,50000
+SALE0070,2025-04-02 17:00:41,Monitor,Computers,5,15000,Chennai,UPI,75000
+SALE0026,2025-04-03 07:06:51,Mouse,Accessories,1,700,Jaipur,Debit Card,700
+SALE0471,2025-04-03 09:43:43,Laptop,Computers,1,55000,Bangalore,Cash,55000
+SALE0480,2025-04-03 14:56:59,Keyboard,Accessories,4,1200,Chennai,UPI,4800
+SALE0061,2025-04-04 17:58:52,Keyboard,Accessories,3,1200,Kolkata,Credit Card,3600
+SALE0348,2025-04-04 18:11:46,Keyboard,Accessories,3,1200,Kolkata,Credit Card,3600
+SALE0055,2025-04-04 20:41:38,Mobile,Mobiles,1,25000,Chennai,Debit Card,25000
+SALE0263,2025-04-05 00:02:37,Laptop,Computers,5,55000,Bangalore,Debit Card,275000
+SALE0049,2025-04-05 01:32:05,Laptop,Computers,5,55000,Jaipur,Debit Card,275000
+SALE0167,2025-04-07 18:42:15,Monitor,Computers,4,15000,Bangalore,Credit Card,60000
+SALE0472,2025-04-07 21:54:56,Mouse,Accessories,2,700,Delhi,Cash,1400
+SALE0351,2025-04-07 23:35:41,Laptop,Computers,2,55000,Mumbai,Credit Card,110000
+SALE0265,2025-04-08 10:07:13,Keyboard,Accessories,5,1200,Mumbai,Debit Card,6000
+SALE0499,2025-04-08 15:48:32,Mouse,Accessories,3,700,Delhi,Debit Card,2100
+SALE0226,2025-04-09 18:51:18,Monitor,Computers,5,15000,Bangalore,Cash,75000
+SALE0442,2025-04-09 21:24:51,Keyboard,Accessories,4,1200,Mumbai,Debit Card,4800
+SALE0006,2025-04-09 21:58:30,Mobile,Mobiles,4,25000,Chennai,Debit Card,100000
+SALE0276,2025-04-11 18:00:13,Keyboard,Accessories,3,1200,Chennai,Cash,3600
+SALE0176,2025-04-11 18:19:16,Mobile,Mobiles,1,25000,Bangalore,Cash,25000
+SALE0371,2025-04-12 18:36:20,Mouse,Accessories,5,700,Kolkata,Credit Card,3500
+SALE0259,2025-04-13 20:09:26,Keyboard,Accessories,5,1200,Chennai,Debit Card,6000
+SALE0488,2025-04-13 21:23:02,Keyboard,Accessories,1,1200,Kolkata,Cash,1200
+SALE0494,2025-04-14 00:08:11,Keyboard,Accessories,3,1200,Jaipur,Cash,3600
+SALE0307,2025-04-14 02:33:05,Monitor,Computers,3,15000,Bangalore,Credit Card,45000
+SALE0386,2025-04-14 10:38:12,Mobile,Mobiles,3,25000,Jaipur,Cash,75000
+SALE0036,2025-04-14 23:20:12,Monitor,Computers,2,15000,Chennai,UPI,30000
+SALE0078,2025-04-15 08:04:13,Mobile,Mobiles,5,25000,Bangalore,Cash,125000
+SALE0085,2025-04-16 10:18:16,Monitor,Computers,1,15000,Bangalore,UPI,15000
+SALE0001,2025-04-19 00:09:55,Keyboard,Accessories,1,1200,Kolkata,Cash,1200
+SALE0258,2025-04-19 06:12:06,Keyboard,Accessories,1,1200,Jaipur,Debit Card,1200
+SALE0075,2025-04-19 14:47:31,Monitor,Computers,4,15000,Chennai,Credit Card,60000
+SALE0364,2025-04-20 14:08:52,Laptop,Computers,5,55000,Jaipur,Cash,275000
+SALE0215,2025-04-23 02:28:04,Laptop,Computers,4,55000,Kolkata,Cash,220000
+SALE0182,2025-04-23 08:59:35,Laptop,Computers,5,55000,Delhi,UPI,275000
+SALE0178,2025-04-23 10:34:51,Laptop,Computers,1,55000,Chennai,Credit Card,55000
+SALE0094,2025-04-23 13:29:05,Laptop,Computers,4,55000,Kolkata,Cash,220000
+SALE0403,2025-04-23 19:09:01,Laptop,Computers,1,55000,Mumbai,Cash,55000
+SALE0090,2025-04-25 00:46:55,Mouse,Accessories,3,700,Bangalore,UPI,2100
+SALE0479,2025-04-25 10:10:26,Headphones,Accessories,2,2000,Delhi,Debit Card,4000
+SALE0352,2025-04-25 11:23:53,Keyboard,Accessories,4,1200,Bangalore,Debit Card,4800
+SALE0194,2025-04-26 05:27:41,Mouse,Accessories,1,700,Jaipur,Credit Card,700
+SALE0067,2025-04-26 05:52:48,Mobile,Mobiles,1,25000,Delhi,UPI,25000
+SALE0240,2025-04-26 07:37:21,Monitor,Computers,5,15000,Jaipur,Cash,75000
+SALE0004,2025-04-26 13:58:18,Mouse,Accessories,2,700,Jaipur,UPI,1400
+SALE0373,2025-04-27 22:41:47,Laptop,Computers,2,55000,Chennai,Cash,110000
+SALE0383,2025-04-30 05:45:30,Monitor,Computers,5,15000,Kolkata,Cash,75000
+SALE0195,2025-04-30 06:32:33,Laptop,Computers,2,55000,Jaipur,Credit Card,110000
+SALE0253,2025-04-30 18:26:54,Keyboard,Accessories,5,1200,Kolkata,UPI,6000
+SALE0301,2025-05-01 16:25:48,Monitor,Computers,3,15000,Delhi,Cash,45000
+SALE0037,2025-05-01 19:35:35,Monitor,Computers,3,15000,Jaipur,Credit Card,45000
+SALE0041,2025-05-03 04:14:46,Laptop,Computers,4,55000,Jaipur,Debit Card,220000
+SALE0143,2025-05-04 00:56:32,Keyboard,Accessories,3,1200,Bangalore,Cash,3600
+SALE0072,2025-05-05 01:00:07,Monitor,Computers,3,15000,Chennai,UPI,45000
+SALE0473,2025-05-05 01:19:21,Mouse,Accessories,2,700,Bangalore,Cash,1400
+SALE0493,2025-05-05 05:06:42,Monitor,Computers,5,15000,Jaipur,UPI,75000
+SALE0212,2025-05-05 18:58:21,Laptop,Computers,2,55000,Delhi,Cash,110000
+SALE0170,2025-05-06 15:46:00,Keyboard,Accessories,1,1200,Delhi,Cash,1200
+SALE0378,2025-05-07 05:25:42,Monitor,Computers,5,15000,Jaipur,Debit Card,75000
+SALE0191,2025-05-07 11:51:24,Headphones,Accessories,3,2000,Chennai,UPI,6000
+SALE0354,2025-05-08 02:04:29,Monitor,Computers,5,15000,Jaipur,UPI,75000
+SALE0109,2025-05-08 09:25:45,Laptop,Computers,4,55000,Bangalore,UPI,220000
+SALE0013,2025-05-09 09:06:29,Monitor,Computers,1,15000,Chennai,Credit Card,15000
+SALE0455,2025-05-09 10:50:52,Mobile,Mobiles,2,25000,Bangalore,UPI,50000
+SALE0409,2025-05-10 08:51:38,Monitor,Computers,2,15000,Kolkata,Debit Card,30000
+SALE0099,2025-05-10 11:19:21,Laptop,Computers,1,55000,Bangalore,Credit Card,55000
+SALE0385,2025-05-10 14:57:48,Headphones,Accessories,3,2000,Chennai,Debit Card,6000
+SALE0207,2025-05-11 03:30:02,Keyboard,Accessories,5,1200,Jaipur,Cash,6000
+SALE0362,2025-05-11 05:01:57,Mouse,Accessories,1,700,Chennai,Debit Card,700
+SALE0400,2025-05-11 06:39:08,Mouse,Accessories,1,700,Delhi,UPI,700
+SALE0282,2025-05-12 00:14:07,Mouse,Accessories,2,700,Bangalore,Debit Card,1400
+SALE0116,2025-05-12 11:43:09,Mobile,Mobiles,5,25000,Bangalore,Cash,125000
+SALE0443,2025-05-12 20:28:03,Monitor,Computers,3,15000,Chennai,Credit Card,45000
+SALE0149,2025-05-12 20:59:02,Keyboard,Accessories,5,1200,Bangalore,Cash,6000
+SALE0189,2025-05-16 00:33:47,Headphones,Accessories,5,2000,Delhi,UPI,10000
+SALE0028,2025-05-16 00:49:28,Laptop,Computers,5,55000,Kolkata,Cash,275000
+SALE0339,2025-05-16 23:32:48,Mouse,Accessories,1,700,Chennai,Credit Card,700
+SALE0267,2025-05-17 19:29:29,Laptop,Computers,5,55000,Chennai,UPI,275000
+SALE0157,2025-05-18 10:00:47,Headphones,Accessories,2,2000,Mumbai,UPI,4000
+SALE0112,2025-05-19 07:40:31,Laptop,Computers,4,55000,Chennai,Credit Card,220000
+SALE0286,2025-05-19 23:07:48,Laptop,Computers,2,55000,Kolkata,UPI,110000
+SALE0232,2025-05-20 06:37:31,Keyboard,Accessories,2,1200,Delhi,Credit Card,2400
+SALE0413,2025-05-20 12:56:39,Mobile,Mobiles,2,25000,Chennai,UPI,50000
+SALE0222,2025-05-21 02:11:36,Mouse,Accessories,1,700,Mumbai,Credit Card,700
+SALE0120,2025-05-21 07:29:08,Keyboard,Accessories,5,1200,Jaipur,UPI,6000
+SALE0423,2025-05-23 05:55:37,Mobile,Mobiles,2,25000,Bangalore,Cash,50000
+SALE0003,2025-05-24 07:31:58,Headphones,Accessories,2,2000,Chennai,Debit Card,4000
+SALE0346,2025-05-24 08:03:37,Mouse,Accessories,2,700,Chennai,Debit Card,1400
+SALE0316,2025-05-24 17:17:00,Keyboard,Accessories,1,1200,Mumbai,Debit Card,1200
+SALE0271,2025-05-24 21:06:56,Headphones,Accessories,3,2000,Mumbai,Cash,6000
+SALE0465,2025-05-25 01:58:47,Mobile,Mobiles,5,25000,Chennai,Cash,125000
+SALE0431,2025-05-25 11:06:14,Keyboard,Accessories,5,1200,Delhi,UPI,6000
+SALE0285,2025-05-25 14:35:27,Laptop,Computers,2,55000,Mumbai,Debit Card,110000
+SALE0238,2025-05-26 00:32:51,Keyboard,Accessories,2,1200,Chennai,Credit Card,2400
+SALE0453,2025-05-26 14:50:22,Headphones,Accessories,4,2000,Mumbai,Cash,8000
+SALE0192,2025-05-27 00:53:39,Laptop,Computers,3,55000,Kolkata,Cash,165000
+SALE0314,2025-05-27 01:20:33,Keyboard,Accessories,2,1200,Jaipur,UPI,2400
+SALE0016,2025-05-27 18:42:10,Keyboard,Accessories,4,1200,Kolkata,UPI,4800
+SALE0018,2025-05-28 09:34:32,Monitor,Computers,1,15000,Kolkata,Cash,15000
+SALE0171,2025-05-29 02:34:39,Keyboard,Accessories,3,1200,Delhi,Debit Card,3600
+SALE0323,2025-05-31 04:51:35,Laptop,Computers,1,55000,Delhi,Credit Card,55000
+SALE0291,2025-05-31 23:48:17,Monitor,Computers,1,15000,Jaipur,UPI,15000
+SALE0451,2025-06-02 04:44:28,Headphones,Accessories,3,2000,Jaipur,Debit Card,6000
+SALE0313,2025-06-07 00:09:41,Laptop,Computers,4,55000,Chennai,UPI,220000
+SALE0114,2025-06-07 11:57:31,Mouse,Accessories,1,700,Mumbai,UPI,700
+SALE0340,2025-06-07 12:55:12,Monitor,Computers,3,15000,Delhi,UPI,45000
+SALE0154,2025-06-08 06:57:06,Mouse,Accessories,5,700,Mumbai,UPI,3500
+SALE0370,2025-06-08 09:23:59,Keyboard,Accessories,3,1200,Mumbai,Credit Card,3600
+SALE0284,2025-06-11 00:45:40,Headphones,Accessories,2,2000,Bangalore,Credit Card,4000
+SALE0237,2025-06-11 04:23:08,Mouse,Accessories,2,700,Delhi,UPI,1400
+SALE0447,2025-06-11 11:47:01,Mobile,Mobiles,1,25000,Chennai,Debit Card,25000
+SALE0168,2025-06-12 14:16:43,Keyboard,Accessories,5,1200,Kolkata,Debit Card,6000
+SALE0079,2025-06-12 18:42:27,Keyboard,Accessories,4,1200,Chennai,UPI,4800
+SALE0027,2025-06-13 18:42:20,Keyboard,Accessories,1,1200,Chennai,Cash,1200
+SALE0357,2025-06-14 02:26:28,Mouse,Accessories,5,700,Chennai,Cash,3500
+SALE0216,2025-06-15 18:18:25,Headphones,Accessories,4,2000,Jaipur,Debit Card,8000
+SALE0448,2025-06-16 14:32:32,Keyboard,Accessories,2,1200,Delhi,Debit Card,2400
+SALE0281,2025-06-17 18:57:34,Keyboard,Accessories,1,1200,Chennai,Debit Card,1200
+SALE0338,2025-06-18 01:50:16,Mobile,Mobiles,4,25000,Bangalore,Cash,100000
+SALE0097,2025-06-18 12:46:33,Keyboard,Accessories,3,1200,Kolkata,Credit Card,3600
+SALE0293,2025-06-18 14:07:59,Keyboard,Accessories,5,1200,Delhi,Credit Card,6000
+SALE0056,2025-06-19 02:08:27,Mouse,Accessories,4,700,Chennai,Credit Card,2800
+SALE0052,2025-06-19 19:36:23,Mobile,Mobiles,2,25000,Kolkata,Debit Card,50000
+SALE0361,2025-06-19 21:04:01,Laptop,Computers,2,55000,Chennai,Credit Card,110000
+SALE0495,2025-06-20 02:41:37,Mouse,Accessories,1,700,Kolkata,Debit Card,700
+SALE0188,2025-06-21 15:17:25,Laptop,Computers,4,55000,Chennai,Credit Card,220000
+SALE0360,2025-06-21 20:06:07,Keyboard,Accessories,2,1200,Mumbai,Debit Card,2400
+SALE0159,2025-06-22 05:59:56,Monitor,Computers,3,15000,Delhi,Cash,45000
+SALE0481,2025-06-23 08:37:29,Mobile,Mobiles,1,25000,Mumbai,Debit Card,25000
+SALE0021,2025-06-24 05:36:10,Mouse,Accessories,4,700,Chennai,UPI,2800
+SALE0002,2025-06-24 14:48:29,Mouse,Accessories,5,700,Bangalore,UPI,3500
+SALE0306,2025-06-24 18:13:23,Mobile,Mobiles,2,25000,Kolkata,UPI,50000
+SALE0311,2025-06-25 12:30:29,Headphones,Accessories,1,2000,Chennai,Credit Card,2000
+SALE0172,2025-06-26 19:19:47,Keyboard,Accessories,5,1200,Chennai,Credit Card,6000
+SALE0262,2025-06-26 23:52:41,Mobile,Mobiles,5,25000,Chennai,Credit Card,125000
+SALE0125,2025-06-27 02:06:51,Headphones,Accessories,2,2000,Jaipur,UPI,4000
+SALE0300,2025-06-27 06:20:31,Headphones,Accessories,3,2000,Chennai,Cash,6000
+SALE0073,2025-06-29 20:50:27,Mobile,Mobiles,1,25000,Bangalore,Cash,25000
+SALE0407,2025-06-30 02:17:23,Laptop,Computers,1,55000,Jaipur,Cash,55000
+SALE0124,2025-07-01 02:44:05,Mouse,Accessories,3,700,Kolkata,Debit Card,2100
+SALE0169,2025-07-01 13:15:44,Keyboard,Accessories,1,1200,Chennai,Debit Card,1200
+SALE0208,2025-07-01 17:54:12,Keyboard,Accessories,2,1200,Mumbai,Cash,2400
+SALE0134,2025-07-03 05:16:00,Headphones,Accessories,2,2000,Delhi,Debit Card,4000
+SALE0415,2025-07-03 08:57:13,Monitor,Computers,2,15000,Jaipur,UPI,30000
+SALE0441,2025-07-03 10:19:35,Mouse,Accessories,4,700,Delhi,Cash,2800
+SALE0011,2025-07-05 05:07:17,Keyboard,Accessories,3,1200,Chennai,Cash,3600
+SALE0273,2025-07-05 15:48:42,Mobile,Mobiles,5,25000,Bangalore,Debit Card,125000
+SALE0376,2025-07-05 22:22:34,Laptop,Computers,1,55000,Bangalore,Credit Card,55000
+SALE0074,2025-07-07 03:36:04,Keyboard,Accessories,3,1200,Chennai,Cash,3600
+SALE0310,2025-07-08 21:22:11,Monitor,Computers,4,15000,Chennai,Credit Card,60000
+SALE0077,2025-07-11 10:43:55,Mobile,Mobiles,1,25000,Bangalore,UPI,25000
+SALE0372,2025-07-12 23:35:42,Mouse,Accessories,1,700,Kolkata,Cash,700
+SALE0095,2025-07-13 13:14:11,Keyboard,Accessories,5,1200,Kolkata,UPI,6000
+SALE0468,2025-07-15 01:16:44,Mobile,Mobiles,5,25000,Chennai,Cash,125000
+SALE0491,2025-07-16 10:34:22,Monitor,Computers,4,15000,Chennai,Credit Card,60000
+SALE0358,2025-07-16 18:51:05,Monitor,Computers,1,15000,Bangalore,Credit Card,15000
+SALE0040,2025-07-17 05:48:36,Keyboard,Accessories,5,1200,Kolkata,Debit Card,6000
+SALE0093,2025-07-17 12:38:38,Mobile,Mobiles,4,25000,Mumbai,Debit Card,100000
+SALE0175,2025-07-17 15:08:26,Headphones,Accessories,4,2000,Mumbai,UPI,8000
+SALE0305,2025-07-22 12:43:20,Mouse,Accessories,2,700,Jaipur,Debit Card,1400
+SALE0498,2025-07-24 05:09:40,Mobile,Mobiles,3,25000,Kolkata,Cash,75000
+SALE0165,2025-07-24 20:56:36,Laptop,Computers,2,55000,Kolkata,Credit Card,110000
+SALE0193,2025-07-25 00:50:57,Monitor,Computers,4,15000,Jaipur,Debit Card,60000
+SALE0496,2025-07-25 21:33:20,Keyboard,Accessories,2,1200,Bangalore,Debit Card,2400
+SALE0051,2025-07-26 02:52:15,Monitor,Computers,2,15000,Chennai,Credit Card,30000
+SALE0158,2025-07-26 05:53:13,Headphones,Accessories,2,2000,Jaipur,UPI,4000
+SALE0350,2025-07-26 07:29:49,Laptop,Computers,5,55000,Kolkata,UPI,275000
+SALE0217,2025-07-27 20:21:43,Laptop,Computers,5,55000,Bangalore,Cash,275000
+SALE0206,2025-07-28 03:54:28,Mobile,Mobiles,4,25000,Kolkata,Credit Card,100000
+SALE0050,2025-07-28 06:24:36,Keyboard,Accessories,2,1200,Bangalore,Cash,2400
+SALE0008,2025-07-28 08:50:27,Headphones,Accessories,4,2000,Bangalore,Credit Card,8000
+SALE0228,2025-07-30 00:07:19,Mouse,Accessories,5,700,Bangalore,UPI,3500
+SALE0057,2025-07-30 06:31:37,Mobile,Mobiles,2,25000,Jaipur,Cash,50000
+SALE0082,2025-07-30 16:09:21,Monitor,Computers,1,15000,Jaipur,Credit Card,15000
+SALE0248,2025-08-01 02:41:58,Mouse,Accessories,2,700,Bangalore,Credit Card,1400
+SALE0328,2025-08-01 10:16:46,Monitor,Computers,5,15000,Bangalore,Debit Card,75000
+SALE0470,2025-08-03 17:36:23,Monitor,Computers,3,15000,Mumbai,Credit Card,45000
+SALE0062,2025-08-04 14:35:33,Mouse,Accessories,5,700,Mumbai,Debit Card,3500
+SALE0015,2025-08-04 19:24:46,Mobile,Mobiles,5,25000,Jaipur,Debit Card,125000
+SALE0437,2025-08-04 23:29:52,Keyboard,Accessories,3,1200,Delhi,UPI,3600
+SALE0224,2025-08-05 03:03:56,Laptop,Computers,5,55000,Kolkata,Debit Card,275000
+SALE0450,2025-08-05 05:47:35,Monitor,Computers,2,15000,Mumbai,Cash,30000
+SALE0173,2025-08-05 16:00:27,Monitor,Computers,4,15000,Jaipur,UPI,60000
+SALE0349,2025-08-06 19:47:19,Headphones,Accessories,5,2000,Mumbai,Cash,10000
+SALE0230,2025-08-11 06:48:17,Mobile,Mobiles,3,25000,Chennai,UPI,75000
+SALE0315,2025-08-11 08:03:29,Laptop,Computers,3,55000,Kolkata,Credit Card,165000
+SALE0065,2025-08-13 10:29:26,Laptop,Computers,5,55000,Jaipur,Debit Card,275000
+SALE0304,2025-08-13 12:06:36,Laptop,Computers,2,55000,Kolkata,UPI,110000
+SALE0155,2025-08-13 21:47:33,Keyboard,Accessories,4,1200,Mumbai,Debit Card,4800
+SALE0303,2025-08-14 21:26:12,Headphones,Accessories,2,2000,Kolkata,Cash,4000
+SALE0490,2025-08-14 23:56:52,Laptop,Computers,4,55000,Chennai,Credit Card,220000
+SALE0382,2025-08-15 08:25:15,Mobile,Mobiles,2,25000,Delhi,Debit Card,50000
+SALE0197,2025-08-16 02:19:16,Mobile,Mobiles,1,25000,Kolkata,Debit Card,25000
+SALE0007,2025-08-16 04:21:30,Headphones,Accessories,2,2000,Kolkata,Debit Card,4000
+SALE0029,2025-08-17 11:19:08,Laptop,Computers,3,55000,Delhi,UPI,165000
+SALE0042,2025-08-17 15:00:47,Headphones,Accessories,2,2000,Jaipur,Debit Card,4000
+SALE0277,2025-08-18 10:15:31,Laptop,Computers,5,55000,Kolkata,Cash,275000
+SALE0091,2025-08-18 23:16:51,Mobile,Mobiles,3,25000,Jaipur,UPI,75000
+SALE0278,2025-08-19 13:48:16,Mobile,Mobiles,5,25000,Kolkata,Debit Card,125000
+SALE0038,2025-08-19 22:02:04,Headphones,Accessories,4,2000,Jaipur,UPI,8000
+SALE0461,2025-08-21 17:04:25,Laptop,Computers,1,55000,Kolkata,Cash,55000
+SALE0380,2025-08-22 01:15:25,Headphones,Accessories,2,2000,Bangalore,UPI,4000
+SALE0318,2025-08-22 10:12:38,Monitor,Computers,5,15000,Mumbai,Cash,75000
+SALE0424,2025-08-22 13:38:32,Monitor,Computers,2,15000,Kolkata,Debit Card,30000
+SALE0280,2025-08-24 12:14:10,Monitor,Computers,1,15000,Mumbai,UPI,15000
+SALE0399,2025-08-25 01:12:52,Laptop,Computers,1,55000,Mumbai,Debit Card,55000
+SALE0466,2025-08-26 12:56:25,Mobile,Mobiles,3,25000,Mumbai,Cash,75000
+SALE0356,2025-08-26 21:39:14,Monitor,Computers,1,15000,Jaipur,Debit Card,15000
+SALE0012,2025-08-27 11:57:45,Headphones,Accessories,2,2000,Chennai,UPI,4000
+SALE0117,2025-08-27 17:50:57,Laptop,Computers,2,55000,Mumbai,UPI,110000
+SALE0438,2025-08-28 05:12:09,Mouse,Accessories,5,700,Chennai,UPI,3500
+SALE0199,2025-08-28 16:40:57,Headphones,Accessories,5,2000,Delhi,UPI,10000
+SALE0289,2025-08-28 18:51:41,Headphones,Accessories,2,2000,Mumbai,UPI,4000
+SALE0058,2025-08-28 19:05:22,Keyboard,Accessories,5,1200,Delhi,UPI,6000
+SALE0048,2025-08-28 21:04:18,Keyboard,Accessories,2,1200,Kolkata,Credit Card,2400
+SALE0186,2025-08-29 15:44:46,Keyboard,Accessories,5,1200,Kolkata,UPI,6000
+SALE0482,2025-08-29 17:18:16,Headphones,Accessories,5,2000,Bangalore,Credit Card,10000
+SALE0080,2025-08-29 20:10:35,Mobile,Mobiles,1,25000,Mumbai,UPI,25000
+SALE0103,2025-08-31 08:28:01,Laptop,Computers,2,55000,Mumbai,UPI,110000
+SALE0142,2025-08-31 11:09:50,Mobile,Mobiles,5,25000,Mumbai,Credit Card,125000
+SALE0110,2025-08-31 22:58:15,Headphones,Accessories,3,2000,Bangalore,Debit Card,6000
+SALE0089,2025-09-01 02:11:45,Mouse,Accessories,5,700,Chennai,Credit Card,3500
+SALE0433,2025-09-01 11:06:06,Laptop,Computers,4,55000,Delhi,Credit Card,220000
+SALE0025,2025-09-02 08:41:58,Monitor,Computers,4,15000,Kolkata,Cash,60000
+SALE0202,2025-09-02 16:40:22,Keyboard,Accessories,3,1200,Kolkata,Cash,3600
+SALE0219,2025-09-03 13:37:46,Mobile,Mobiles,4,25000,Chennai,UPI,100000
+SALE0145,2025-09-04 18:15:39,Headphones,Accessories,1,2000,Chennai,Credit Card,2000
+SALE0264,2025-09-05 22:02:25,Headphones,Accessories,3,2000,Mumbai,UPI,6000
+SALE0019,2025-09-07 21:28:09,Mobile,Mobiles,4,25000,Bangalore,UPI,100000
+SALE0288,2025-09-08 01:39:37,Headphones,Accessories,3,2000,Delhi,Credit Card,6000
+SALE0123,2025-09-08 17:13:33,Monitor,Computers,3,15000,Delhi,Credit Card,45000
+SALE0396,2025-09-10 06:07:46,Mobile,Mobiles,5,25000,Delhi,Debit Card,125000
+SALE0256,2025-09-12 19:29:37,Headphones,Accessories,1,2000,Delhi,Debit Card,2000
+SALE0163,2025-09-13 02:11:52,Mouse,Accessories,2,700,Jaipur,Cash,1400
+SALE0395,2025-09-14 11:34:34,Mobile,Mobiles,1,25000,Delhi,Debit Card,25000
+SALE0177,2025-09-14 23:30:54,Keyboard,Accessories,1,1200,Mumbai,Debit Card,1200
+SALE0457,2025-09-15 03:16:37,Mouse,Accessories,3,700,Mumbai,UPI,2100
+SALE0476,2025-09-15 18:32:35,Mouse,Accessories,4,700,Delhi,Cash,2800
+SALE0367,2025-09-16 06:36:59,Headphones,Accessories,2,2000,Jaipur,UPI,4000
+SALE0329,2025-09-16 22:16:32,Monitor,Computers,2,15000,Chennai,Debit Card,30000
+SALE0418,2025-09-17 03:33:37,Mobile,Mobiles,3,25000,Chennai,Debit Card,75000
+SALE0269,2025-09-18 04:12:30,Monitor,Computers,2,15000,Jaipur,Cash,30000
+SALE0046,2025-09-18 06:57:09,Laptop,Computers,3,55000,Delhi,UPI,165000
+SALE0254,2025-09-20 05:04:21,Headphones,Accessories,1,2000,Mumbai,UPI,2000
+SALE0255,2025-09-21 18:55:42,Mobile,Mobiles,2,25000,Mumbai,Cash,50000
+SALE0366,2025-09-21 23:28:25,Mouse,Accessories,1,700,Delhi,UPI,700
+SALE0436,2025-09-22 04:21:11,Keyboard,Accessories,3,1200,Mumbai,Debit Card,3600
+SALE0161,2025-09-22 20:25:47,Mobile,Mobiles,5,25000,Jaipur,UPI,125000
+SALE0321,2025-09-23 03:58:02,Headphones,Accessories,1,2000,Kolkata,Debit Card,2000
+SALE0257,2025-09-25 13:23:12,Headphones,Accessories,3,2000,Chennai,Debit Card,6000
+SALE0478,2025-09-26 05:09:43,Mouse,Accessories,5,700,Mumbai,Credit Card,3500
+SALE0335,2025-09-27 09:57:38,Monitor,Computers,1,15000,Kolkata,UPI,15000
+SALE0174,2025-09-27 12:00:56,Monitor,Computers,1,15000,Kolkata,UPI,15000
+SALE0044,2025-09-27 13:20:43,Headphones,Accessories,3,2000,Bangalore,Cash,6000
+SALE0324,2025-09-27 18:11:01,Keyboard,Accessories,4,1200,Chennai,Credit Card,4800
+SALE0439,2025-10-03 10:36:44,Keyboard,Accessories,4,1200,Mumbai,Debit Card,4800
+SALE0332,2025-10-03 18:39:02,Monitor,Computers,3,15000,Chennai,UPI,45000
+SALE0397,2025-10-05 09:04:14,Headphones,Accessories,4,2000,Chennai,UPI,8000
+SALE0384,2025-10-06 19:57:30,Mobile,Mobiles,2,25000,Jaipur,Credit Card,50000
+SALE0295,2025-10-06 22:50:38,Laptop,Computers,1,55000,Jaipur,Debit Card,55000
+SALE0474,2025-10-08 14:44:42,Laptop,Computers,5,55000,Chennai,Cash,275000
+SALE0115,2025-10-09 09:59:41,Mobile,Mobiles,5,25000,Delhi,Debit Card,125000
+SALE0023,2025-10-09 14:06:45,Keyboard,Accessories,2,1200,Delhi,Debit Card,2400
+SALE0156,2025-10-11 02:53:01,Mouse,Accessories,3,700,Jaipur,UPI,2100
+SALE0308,2025-10-11 11:43:56,Mobile,Mobiles,3,25000,Mumbai,UPI,75000
+SALE0336,2025-10-13 14:46:19,Headphones,Accessories,3,2000,Jaipur,Credit Card,6000
+SALE0326,2025-10-14 06:21:12,Headphones,Accessories,5,2000,Kolkata,UPI,10000
+SALE0102,2025-10-15 06:42:52,Laptop,Computers,3,55000,Kolkata,Cash,165000
+SALE0196,2025-10-15 11:45:12,Headphones,Accessories,1,2000,Kolkata,Cash,2000
+SALE0497,2025-10-16 10:24:54,Mobile,Mobiles,4,25000,Chennai,Debit Card,100000
+SALE0146,2025-10-19 23:33:11,Laptop,Computers,4,55000,Mumbai,UPI,220000
+SALE0179,2025-10-20 08:09:08,Monitor,Computers,5,15000,Delhi,Debit Card,75000
+SALE0319,2025-10-21 01:58:42,Mouse,Accessories,4,700,Bangalore,Credit Card,2800
+SALE0434,2025-10-22 08:20:22,Mouse,Accessories,3,700,Bangalore,Cash,2100
+SALE0203,2025-10-23 20:01:38,Laptop,Computers,4,55000,Jaipur,UPI,220000
+SALE0087,2025-10-24 02:54:49,Laptop,Computers,4,55000,Jaipur,Cash,220000
+SALE0463,2025-10-25 07:30:22,Mouse,Accessories,1,700,Bangalore,UPI,700
+SALE0043,2025-10-26 16:05:06,Mouse,Accessories,5,700,Mumbai,Credit Card,3500
+SALE0408,2025-10-27 22:17:17,Monitor,Computers,4,15000,Kolkata,Debit Card,60000
+SALE0147,2025-10-27 23:45:39,Keyboard,Accessories,1,1200,Delhi,Debit Card,1200
+SALE0427,2025-10-28 00:12:54,Mobile,Mobiles,5,25000,Delhi,UPI,125000
+SALE0053,2025-10-28 09:46:16,Mobile,Mobiles,2,25000,Delhi,Credit Card,50000
+SALE0342,2025-10-29 10:58:56,Keyboard,Accessories,3,1200,Mumbai,Credit Card,3600
+SALE0022,2025-10-30 01:37:21,Laptop,Computers,4,55000,Mumbai,Cash,220000
+SALE0389,2025-10-30 16:48:15,Laptop,Computers,4,55000,Mumbai,Cash,220000
+SALE0454,2025-10-30 18:39:54,Keyboard,Accessories,5,1200,Kolkata,Debit Card,6000
+SALE0229,2025-10-31 11:36:10,Keyboard,Accessories,5,1200,Mumbai,UPI,6000
+SALE0100,2025-10-31 21:30:29,Mouse,Accessories,4,700,Mumbai,Cash,2800
+SALE0009,2025-11-01 13:08:31,Headphones,Accessories,2,2000,Kolkata,UPI,4000
+SALE0244,2025-11-01 19:37:43,Laptop,Computers,2,55000,Jaipur,Cash,110000
+SALE0410,2025-11-02 18:18:22,Keyboard,Accessories,3,1200,Mumbai,Credit Card,3600
+SALE0359,2025-11-03 12:23:35,Headphones,Accessories,4,2000,Jaipur,Debit Card,8000
+SALE0083,2025-11-04 09:02:42,Keyboard,Accessories,3,1200,Jaipur,Debit Card,3600
+SALE0435,2025-11-05 23:43:58,Keyboard,Accessories,1,1200,Jaipur,Credit Card,1200
+SALE0092,2025-11-06 23:31:13,Mouse,Accessories,1,700,Kolkata,Credit Card,700
+SALE0250,2025-11-07 16:48:31,Keyboard,Accessories,3,1200,Chennai,Debit Card,3600
+SALE0394,2025-11-07 23:11:31,Mouse,Accessories,3,700,Delhi,Debit Card,2100
+SALE0218,2025-11-09 04:37:14,Mobile,Mobiles,1,25000,Delhi,Cash,25000
+SALE0223,2025-11-10 13:03:45,Laptop,Computers,1,55000,Jaipur,Cash,55000
+SALE0449,2025-11-11 06:39:39,Mobile,Mobiles,3,25000,Jaipur,UPI,75000
+SALE0242,2025-11-11 23:38:35,Headphones,Accessories,1,2000,Bangalore,Cash,2000
+SALE0375,2025-11-12 07:00:30,Mobile,Mobiles,1,25000,Mumbai,Credit Card,25000
+SALE0030,2025-11-13 12:09:22,Headphones,Accessories,3,2000,Delhi,UPI,6000
+SALE0130,2025-11-13 17:13:55,Laptop,Computers,4,55000,Mumbai,Debit Card,220000
+SALE0098,2025-11-15 18:48:18,Mouse,Accessories,4,700,Jaipur,Cash,2800
+SALE0139,2025-11-16 07:49:54,Headphones,Accessories,2,2000,Delhi,Cash,4000
+SALE0275,2025-11-17 12:36:40,Keyboard,Accessories,1,1200,Chennai,Cash,1200
+SALE0487,2025-11-17 21:19:28,Monitor,Computers,3,15000,Mumbai,UPI,45000
+SALE0221,2025-11-20 01:56:49,Monitor,Computers,1,15000,Mumbai,Debit Card,15000
+SALE0088,2025-11-20 11:56:36,Monitor,Computers,1,15000,Jaipur,Credit Card,15000
+SALE0283,2025-11-21 10:16:45,Mouse,Accessories,4,700,Jaipur,Credit Card,2800
+SALE0166,2025-11-21 10:44:35,Mouse,Accessories,4,700,Delhi,Cash,2800
+SALE0236,2025-11-21 21:51:59,Monitor,Computers,2,15000,Kolkata,Debit Card,30000
+SALE0241,2025-11-22 03:39:21,Monitor,Computers,5,15000,Delhi,Credit Card,75000
+SALE0211,2025-11-22 09:19:46,Headphones,Accessories,2,2000,Bangalore,UPI,4000
+SALE0106,2025-11-22 15:04:46,Keyboard,Accessories,3,1200,Bangalore,Debit Card,3600
+SALE0104,2025-11-23 02:38:31,Laptop,Computers,5,55000,Delhi,Debit Card,275000
+SALE0440,2025-11-23 05:42:01,Monitor,Computers,2,15000,Mumbai,UPI,30000
+SALE0108,2025-11-23 11:32:50,Headphones,Accessories,1,2000,Bangalore,Cash,2000
+SALE0500,2025-11-23 15:28:21,Keyboard,Accessories,1,1200,Chennai,Cash,1200
+SALE0096,2025-11-23 16:30:30,Keyboard,Accessories,1,1200,Mumbai,UPI,1200
+SALE0126,2025-11-24 06:11:08,Keyboard,Accessories,4,1200,Delhi,UPI,4800
+SALE0414,2025-11-26 02:12:31,Mobile,Mobiles,4,25000,Bangalore,Debit Card,100000
+SALE0341,2025-11-26 07:12:31,Laptop,Computers,3,55000,Chennai,UPI,165000
+SALE0121,2025-11-26 17:13:09,Mobile,Mobiles,3,25000,Chennai,Debit Card,75000
+SALE0485,2025-11-28 15:47:47,Laptop,Computers,1,55000,Jaipur,Credit Card,55000
+SALE0458,2025-11-29 12:07:17,Mobile,Mobiles,4,25000,Jaipur,UPI,100000
+SALE0417,2025-11-29 23:22:05,Laptop,Computers,4,55000,Delhi,Cash,220000
+SALE0231,2025-11-30 20:29:10,Monitor,Computers,5,15000,Delhi,Debit Card,75000
+SALE0309,2025-12-01 02:03:25,Mobile,Mobiles,2,25000,Mumbai,UPI,50000
+SALE0214,2025-12-02 17:49:07,Laptop,Computers,2,55000,Kolkata,Credit Card,110000
+SALE0406,2025-12-03 20:45:35,Keyboard,Accessories,4,1200,Bangalore,UPI,4800
+SALE0119,2025-12-04 02:15:00,Laptop,Computers,2,55000,Kolkata,Credit Card,110000
+SALE0234,2025-12-06 22:57:23,Headphones,Accessories,5,2000,Jaipur,Debit Card,10000
+SALE0390,2025-12-07 12:01:50,Laptop,Computers,5,55000,Mumbai,Cash,275000
+SALE0345,2025-12-07 17:48:21,Keyboard,Accessories,5,1200,Mumbai,Cash,6000
+SALE0425,2025-12-07 19:34:53,Laptop,Computers,3,55000,Jaipur,Credit Card,165000
+SALE0279,2025-12-07 23:45:04,Laptop,Computers,4,55000,Delhi,Credit Card,220000
+SALE0111,2025-12-08 15:25:23,Headphones,Accessories,5,2000,Bangalore,UPI,10000
+SALE0287,2025-12-08 15:29:44,Headphones,Accessories,3,2000,Bangalore,Debit Card,6000
+SALE0204,2025-12-09 07:56:53,Monitor,Computers,2,15000,Mumbai,Credit Card,30000
+SALE0198,2025-12-10 21:43:47,Keyboard,Accessories,1,1200,Chennai,Credit Card,1200
+SALE0343,2025-12-10 23:13:38,Laptop,Computers,5,55000,Chennai,Credit Card,275000
+SALE0272,2025-12-12 11:08:59,Keyboard,Accessories,1,1200,Jaipur,Cash,1200
+SALE0127,2025-12-14 00:32:13,Monitor,Computers,1,15000,Kolkata,Credit Card,15000
+SALE0444,2025-12-14 03:13:07,Headphones,Accessories,4,2000,Kolkata,Debit Card,8000
+SALE0420,2025-12-14 22:07:44,Mouse,Accessories,1,700,Mumbai,Cash,700
+SALE0128,2025-12-15 05:07:03,Headphones,Accessories,2,2000,Chennai,UPI,4000
+SALE0014,2025-12-15 06:13:45,Mouse,Accessories,5,700,Jaipur,Credit Card,3500
+SALE0131,2025-12-15 15:15:13,Headphones,Accessories,1,2000,Kolkata,Cash,2000
+SALE0402,2025-12-17 20:54:42,Mobile,Mobiles,4,25000,Jaipur,Credit Card,100000
+SALE0297,2025-12-18 03:16:48,Monitor,Computers,5,15000,Kolkata,Credit Card,75000
+SALE0377,2025-12-18 11:44:47,Mobile,Mobiles,3,25000,Bangalore,UPI,75000
+SALE0330,2025-12-19 06:33:47,Monitor,Computers,5,15000,Mumbai,Debit Card,75000
+SALE0475,2025-12-19 08:19:48,Mouse,Accessories,2,700,Kolkata,Credit Card,1400
+SALE0261,2025-12-20 09:40:58,Laptop,Computers,1,55000,Bangalore,Debit Card,55000
+SALE0260,2025-12-20 15:35:53,Laptop,Computers,4,55000,Jaipur,Cash,220000
+SALE0033,2025-12-20 16:49:58,Keyboard,Accessories,3,1200,Delhi,UPI,3600
+SALE0381,2025-12-24 04:43:29,Monitor,Computers,4,15000,Jaipur,Debit Card,60000
+SALE0201,2025-12-24 10:33:36,Laptop,Computers,1,55000,Chennai,UPI,55000
+SALE0063,2025-12-25 15:50:22,Headphones,Accessories,4,2000,Mumbai,Debit Card,8000
+SALE0292,2025-12-26 05:13:21,Laptop,Computers,4,55000,Kolkata,Cash,220000
+SALE0185,2025-12-26 08:58:03,Laptop,Computers,5,55000,Kolkata,Debit Card,275000
+SALE0210,2025-12-26 15:27:44,Mobile,Mobiles,4,25000,Kolkata,Credit Card,100000
+SALE0133,2025-12-28 14:03:49,Monitor,Computers,5,15000,Kolkata,Credit Card,75000
+SALE0422,2025-12-29 20:09:39,Mobile,Mobiles,4,25000,Delhi,Credit Card,100000
+SALE0024,2025-12-31 22:19:55,Mobile,Mobiles,3,25000,Mumbai,Cash,75000
